@@ -7,6 +7,8 @@
 
 **MCU**：STM32F103C8T6（72 MHz） ｜ **工程**：Keil MDK 5（`.uvprojx`） ｜ **库**：STM32F10x StdPeriph V3.5.0
 
+![系统架构图：语音识别模块经 USART3 发送指令字节，STM32 控制 LED、WS2812 RGB 并采集雨滴传感器](docs/images/architecture.svg)
+
 ---
 
 ## 一、功能与实现要点

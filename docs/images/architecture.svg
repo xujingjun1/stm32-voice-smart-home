@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1120" viewBox="0 0 1800 1120" font-family="-apple-system,Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<rect width="1800" height="1120" fill="#ffffff"/>
+<text x="900" y="80" font-size="52" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="900" dy="0">STM32 语音识别智能家居</tspan></text>
+<text x="900" y="140" font-size="30" fill="#57606a" text-anchor="middle"><tspan x="900" dy="0">STM32F103C8T6 + 标准外设库 V3.5.0 · Keil MDK 工程开箱可编译</tspan></text>
+<rect x="70" y="240" width="430" height="290" rx="18" fill="#f3e8ff" stroke="#8250df" stroke-width="2"/>
+<text x="285" y="320" font-size="42" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="285" dy="0">语音识别模块</tspan></text>
+<text x="285" y="390" font-size="29" fill="#57606a" text-anchor="middle"><tspan x="285" dy="0">USART3（PB10/PB11）· 9600 bps</tspan><tspan x="285" dy="44">接收中断逐字节收</tspan><tspan x="285" dy="44">+ 空闲中断收尾</tspan></text>
+<rect x="700" y="240" width="400" height="290" rx="18" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<text x="900" y="320" font-size="40" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="900" dy="0">STM32F103C8T6</tspan></text>
+<text x="900" y="390" font-size="30" fill="#57606a" text-anchor="middle"><tspan x="900" dy="0">72 MHz</tspan><tspan x="900" dy="44">单字节指令帧解析</tspan><tspan x="900" dy="44">按键消抖状态机</tspan></text>
+<rect x="1300" y="240" width="430" height="290" rx="18" fill="#f6f8fa" stroke="#57606a" stroke-width="2"/>
+<text x="1515" y="320" font-size="40" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="1515" dy="0">PC 调试</tspan></text>
+<text x="1515" y="400" font-size="30" fill="#57606a" text-anchor="middle"><tspan x="1515" dy="0">USB 虚拟串口</tspan><tspan x="1515" dy="46">语音数据透传</tspan></text>
+<defs><marker id="ah13976" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#0969da"/></marker></defs>
+<line x1="510" y1="385" x2="690" y2="385" stroke="#0969da" stroke-width="4" marker-end="url(#ah13976)"/>
+<text x="600" y="345" font-size="28" fill="#0969da" text-anchor="middle" font-weight="bold"><tspan x="600" dy="0">指令字节</tspan></text>
+<defs><marker id="ah88624" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#57606a"/></marker></defs>
+<line x1="1110" y1="385" x2="1290" y2="385" stroke="#57606a" stroke-width="4" marker-end="url(#ah88624)"/>
+<text x="70" y="610" font-size="30" fill="#1a7f37" text-anchor="start" font-weight="bold"><tspan x="70" dy="0">执行与采集</tspan></text>
+<rect x="70" y="640" width="390" height="190" rx="18" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="265" y="705" font-size="36" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="265" dy="0">3 路 LED</tspan></text>
+<text x="265" y="762" font-size="28" fill="#57606a" text-anchor="middle"><tspan x="265" dy="0">联动开关</tspan><tspan x="265" dy="42">呼吸灯调光</tspan></text>
+<defs><marker id="ah23285" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1a7f37"/></marker></defs>
+<line x1="760" y1="540" x2="265" y2="630" stroke="#1a7f37" stroke-width="4" marker-end="url(#ah23285)"/>
+<rect x="500" y="640" width="390" height="190" rx="18" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="695" y="705" font-size="36" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="695" dy="0">WS2812 RGB</tspan></text>
+<text x="695" y="762" font-size="28" fill="#57606a" text-anchor="middle"><tspan x="695" dy="0">GPIO + NOP 位带编码</tspan><tspan x="695" dy="42">红 / 绿 / 蓝 / 灭</tspan></text>
+<defs><marker id="ah49769" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1a7f37"/></marker></defs>
+<line x1="760" y1="540" x2="695" y2="630" stroke="#1a7f37" stroke-width="4" marker-end="url(#ah49769)"/>
+<rect x="930" y="640" width="390" height="190" rx="18" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="1125" y="705" font-size="36" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="1125" dy="0">雨滴传感器</tspan></text>
+<text x="1125" y="762" font-size="28" fill="#57606a" text-anchor="middle"><tspan x="1125" dy="0">ADC2 通道 9</tspan><tspan x="1125" dy="42">5 次采样均值滤波</tspan></text>
+<defs><marker id="ah43236" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1a7f37"/></marker></defs>
+<line x1="1040" y1="540" x2="1125" y2="630" stroke="#1a7f37" stroke-width="4" marker-end="url(#ah43236)"/>
+<rect x="1360" y="640" width="390" height="190" rx="18" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="1555" y="705" font-size="36" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="1555" dy="0">按键 KEY1</tspan></text>
+<text x="1555" y="762" font-size="28" fill="#57606a" text-anchor="middle"><tspan x="1555" dy="0">长按进入语音</tspan><tspan x="1555" dy="42">固件下载模式</tspan></text>
+<defs><marker id="ah67913" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#1a7f37"/></marker></defs>
+<line x1="1040" y1="540" x2="1555" y2="630" stroke="#1a7f37" stroke-width="4" marker-end="url(#ah67913)"/>
+<text x="70" y="915" font-size="30" fill="#0969da" text-anchor="start" font-weight="bold"><tspan x="70" dy="0">语音指令表</tspan></text>
+<rect x="70" y="945" width="265" height="110" rx="18" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<text x="202" y="993" font-size="32" fill="#0969da" text-anchor="middle" font-weight="bold"><tspan x="202" dy="0">0xAA</tspan></text>
+<text x="202" y="1038" font-size="26" fill="#57606a" text-anchor="middle"><tspan x="202" dy="0">LED 全开</tspan></text>
+<rect x="355" y="945" width="265" height="110" rx="18" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<text x="487" y="993" font-size="32" fill="#0969da" text-anchor="middle" font-weight="bold"><tspan x="487" dy="0">0xAB</tspan></text>
+<text x="487" y="1038" font-size="26" fill="#57606a" text-anchor="middle"><tspan x="487" dy="0">LED 全关</tspan></text>
+<rect x="640" y="945" width="265" height="110" rx="18" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<text x="772" y="993" font-size="32" fill="#0969da" text-anchor="middle" font-weight="bold"><tspan x="772" dy="0">0xAC</tspan></text>
+<text x="772" y="1038" font-size="26" fill="#57606a" text-anchor="middle"><tspan x="772" dy="0">RGB 红</tspan></text>
+<rect x="925" y="945" width="265" height="110" rx="18" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<text x="1057" y="993" font-size="32" fill="#0969da" text-anchor="middle" font-weight="bold"><tspan x="1057" dy="0">0xAD</tspan></text>
+<text x="1057" y="1038" font-size="26" fill="#57606a" text-anchor="middle"><tspan x="1057" dy="0">RGB 绿</tspan></text>
+<rect x="1210" y="945" width="265" height="110" rx="18" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<text x="1342" y="993" font-size="32" fill="#0969da" text-anchor="middle" font-weight="bold"><tspan x="1342" dy="0">0xAE</tspan></text>
+<text x="1342" y="1038" font-size="26" fill="#57606a" text-anchor="middle"><tspan x="1342" dy="0">RGB 蓝</tspan></text>
+<rect x="1495" y="945" width="265" height="110" rx="18" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+<text x="1627" y="993" font-size="32" fill="#0969da" text-anchor="middle" font-weight="bold"><tspan x="1627" dy="0">0xAF</tspan></text>
+<text x="1627" y="1038" font-size="26" fill="#57606a" text-anchor="middle"><tspan x="1627" dy="0">RGB 熄灭</tspan></text>
+</svg>
